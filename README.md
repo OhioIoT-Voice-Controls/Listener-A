@@ -52,7 +52,7 @@ You will see that this is the file shown in this git repo.  Reviewing the code y
 - [Listener B](https://github.com/OhioIoT-Voice-Controls/Listener-B)
 - [Listener C Build](https://github.com/OhioIoT-Voice-Controls/Listener-C-Build)
 - [Listener C](https://github.com/OhioIoT-Voice-Controls/Listener-C)
-- [OhioIoT YouTube Channel](https://www.youtube.com/@ohioiot) - Agenda free tutorials showing you how to get started in IoT
+- [OhioIoT YouTube Channel](https://www.youtube.com/@ohioiot) - Practical ESP32 and Raspberry Pi projects with real, working code
 - [OhioIoT GitHub Index](https://github.com/OhioIoT-Examples) - The central index of code examples available on GitHub
 
 ## About
